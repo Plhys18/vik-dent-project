@@ -26,6 +26,7 @@ function App() {
             <Route path="/vybaveni-ordinace" element={<Equipment />} />
             <Route path="/dentalni-hygiena" element={<Hygiene />} />
             <Route path="/kontakt" element={<Contact />} />
+            <Route path="*" element={<Home />} />
           </Routes>
         </main>
         <Footer />
